@@ -1,6 +1,6 @@
 Diagrams generated with [https://www.websequencediagrams.com/](https://www.websequencediagrams.com/)
 ## XML Data Import
-
+[[/images/workflows/import_xml.png|Import XML]]
 ```
 title Import XML
 actor User
