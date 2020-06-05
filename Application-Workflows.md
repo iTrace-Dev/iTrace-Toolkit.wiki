@@ -22,3 +22,21 @@ Database->Data Handler: Query Results
 Data Handler->Qt UI: Return Query Results
 Qt UI->Qt UI: Populate UI with Query Data Handler
 ```
+
+## Fixation Filtering
+[[/images/workflow/fixation_filtering.png|Fixation Filtering]]
+```
+title Fixation Filtering
+actor User
+User->+Qt UI: Define data subset
+Qt UI->+Data Handler: Query composition
+Data Handler->+Database: Apply database query
+Database->-Data Handler: Query Results
+Data Handler->-Qt UI: Return Query Results
+Qt UI->-Qt UI: Populate UI with Query Data Handler
+
+User->Qt UI: Configure Fixation Filter
+Qt UI->Fixation:Apply Fixation
+Fixation->Data Handler: Calculate Fixations
+Data Handler->Database: Write Fixations
+```
