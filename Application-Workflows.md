@@ -9,3 +9,16 @@ Qt UI->Data Handler: Determine XML Type (Core/Plugin)
 Data Handler->Database: Import XML Data
 Data Handler->Database: Commit Data Handler
 ```
+
+## Data Querying
+[[/images/workflows/query_data.png|Query Data]]
+```
+title Query Data
+actor User
+User->+Qt UI: Define data subset
+Qt UI->Data Handler: Query composition
+Data Handler->+Database: Apply database query
+Database->Data Handler: Query Results
+Data Handler->Qt UI: Return Query Results
+Qt UI->Qt UI: Populate UI with Query Data Handler
+```
