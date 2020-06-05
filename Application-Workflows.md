@@ -23,6 +23,11 @@ Data Handler->Qt UI: Return Query Results
 Qt UI->Qt UI: Populate UI with Query Data Handler
 ```
 
+Data Querying Options:
+* Session
+* Participant
+* Task
+
 ## Fixation Filtering
 [[/images/workflows/fixation_filtering.png|Fixation Filtering]]
 ```
