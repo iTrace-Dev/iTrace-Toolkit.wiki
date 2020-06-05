@@ -24,7 +24,7 @@ Qt UI->Qt UI: Populate UI with Query Data Handler
 ```
 
 ## Fixation Filtering
-[[/images/workflow/fixation_filtering.png|Fixation Filtering]]
+[[/images/workflows/fixation_filtering.png|Fixation Filtering]]
 ```
 title Fixation Filtering
 actor User
