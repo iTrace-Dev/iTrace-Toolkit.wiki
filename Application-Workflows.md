@@ -6,7 +6,7 @@ title Import Core and Plugin XML
 actor User
 User->Qt UI: Select Core XML
 Qt UI->+Data Handler: Open and Process Core Data
-Data Handler->Database: Import XML Data
+Data Handler->Database: Import Core Data
 Data Handler->Database: Commit Data to Database
 Data Handler->-Qt UI: Display Data Storage Status
 User->Qt UI: Select Plugin XML
