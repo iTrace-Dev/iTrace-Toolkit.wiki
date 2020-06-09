@@ -1,13 +1,19 @@
 Diagrams generated with [https://www.websequencediagrams.com/](https://www.websequencediagrams.com/)
 ## XML Data Import
-[[/images/workflows/import_xml.png|Import XML]]
+[[/images/workflows/import_core_plugin_xml|Import Core and Plugin XML]]
 ```
-title Import XML
+title Import Core and Plugin XML
 actor User
-User->Qt UI: Select XML
-Qt UI->Data Handler: Determine XML Type (Core/Plugin)
+User->Qt UI: Select Core XML
+Qt UI->+Data Handler: Open and Process Core Data
 Data Handler->Database: Import XML Data
-Data Handler->Database: Commit Data Handler
+Data Handler->Database: Commit Data to Database
+Data Handler->-Qt UI: Display Data Storage Status
+User->Qt UI: Select Plugin XML
+Qt UI->+Data Handler: Open and Process Plugin Data
+Data Handler->Database: Associate Plugin Context with Core Data
+Data Handler->Database: Commit Data to Database
+Data Handler->-Qt UI: Display Data Storage Status
 ```
 
 ## Data Querying
