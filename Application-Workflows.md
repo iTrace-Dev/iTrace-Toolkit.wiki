@@ -72,3 +72,7 @@ Data Handler->-User: Write Fixations to File
 
 ### Example Scenario:
 Grace wants to run analysis on some of the data contained within the study database. She first defines a query to select only the records she is interested in processing. She opens the query builder and selects the "By Task" query and enters the task name "Func Comp 1". Grace clicks select to see all the data records she will be analyzing and verifies the query was accurate. Grace opens the Fixation Analysis tool selects and fixation filtering algorithm. The default parameter values are shown and she edits each parameter as necessary. Grace clicks "Process" and sees a progress bar indicating the approximate duration of the fixation filtering process. When the progress bar indicates completion and closes, Grace can see the fixation filter results displayed in a data table view. If Grace likes the results she can choose to export or commit the results to the study database. If the results are not satisfactory, Grace and re-run the fixation processing with different parameters or a different algorithm.
+
+Questions
+* Should the querying be done before the running of analysis? I would say yes. 
+* If someone reruns the query on same data, we should ask "Do you want to rewrite" or just "write new ones?" - do we want at full rewrite or just whatever is modified?  This is a possibility if someone only selects on task but then wants to do all tasks and forgets they did only one task before. 
