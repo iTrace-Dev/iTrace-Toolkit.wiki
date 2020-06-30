@@ -46,7 +46,7 @@ Data Querying Options Include (but not limited to):
 
 ### Example Scenario:
 
-Ada would like to choose a subset of the data in the study database for processing. She selects three participants who performed the "Debug Function" task using the "canned" query builder feature and clicks "Select". The complete results (or at least subset) are then displayed in a spreadsheet like data table view indicating the data records and fields selected. Ada can now begin analysis on this subset of the study data.  **Note: please elaborate on what results are displayed.  This scenario is confusing as it is written. Are you talking about having a "view" in database terminology?**
+Ada would like to choose a subset of the data in the study database for processing. She selects three participants who performed the "Debug Function" task using the "canned" query builder feature and clicks "Select". The complete results (or at least subset) are then displayed in a spreadsheet like data table view indicating the data records and fields selected. Ada can now begin analysis on this subset of the study data.  
 
 ## Fixation Filtering
 [[/images/workflows/fixation_filtering.png|Fixation Filtering]]
