@@ -107,6 +107,7 @@
 **`files` table:** Table containing information on those files who's data has been added to the database already
 * file_hash: hash value for imported iTrace XML data file
 * file_full_path: path of the iTrace XML data imported
+* file_type: type of file (core, mcvs_plugin, chrome_plugin, etc)
 
 **`participant` table** Table containing participant ids
 * participant_id: anonymous id for the participant
