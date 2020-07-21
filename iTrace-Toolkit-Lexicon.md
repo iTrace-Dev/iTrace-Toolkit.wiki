@@ -10,7 +10,8 @@ To keep UI element text and documentation language consistent, this wiki page co
 * **Source Mapping** - an activity to associate textual, syntactic, and positional information from a srcML file with core and plugin data
 
 ### Universal
-* **calibration** - data collected and used for the purpose of verifying sufficiently accurate operation of an eye tracking device 
+* **calibration** - data collected and used for the purpose of verifying sufficiently accurate operation of an eye tracking device
+* **recording** - an active data collection activity where information is received from a hardware based eye tracking device
 * **session** - a duration of data collection that begins with recording non-calibration eye tracking activity and ends when the recording is stopped
 * **end user** - researcher or individual administering eye tracking data collection
 * **participant** - individual taking part in one or more sessions
