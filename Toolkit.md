@@ -1,0 +1,2 @@
+# Toolkit Class Design
+The Toolkit has been through some revision changes. We're currently trying to generally follow [this](https://app.lucidchart.com/invitations/accept/2145716f-be3c-4b98-89ff-ca9673a0131b) makeshift Class Diagram for the creation of the program.
