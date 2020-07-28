@@ -3,7 +3,7 @@ To keep UI element text and documentation language consistent, this wiki page co
 ## Lexicon
 
 ### iTrace Toolkit
-* **filter** - a request for a subset of gaze data from a particular group of tasks, participants, sessions, or any combination therein defined by an end user
+* **data filter** - a request for a subset of gaze data from a particular group of tasks, participants, sessions, or any combination therein defined by an end user
 * **analysis** - any form of data processing/manipulation involving the results of a filter
 * **visualization** - any form of filter or analysis result representation featuring a predominantly graphical representation
 * **srcML file** - a markup format applied to source code that provides syntactic and line/column positional information for all textual tokens
