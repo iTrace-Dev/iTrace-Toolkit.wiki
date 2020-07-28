@@ -5,7 +5,7 @@ To keep UI element text and documentation language consistent, this wiki page co
 ### iTrace Toolkit
 * **data filter** - a request for a subset of gaze data from a particular group of tasks, participants, sessions, or any combination therein defined by an end user
 * **analysis** - any form of data processing/manipulation involving the results of a filter
-* **visualization** - any form of filter or analysis result representation featuring a predominantly graphical representation
+* **visualization** - any form of data filter or analysis result representation featuring a predominantly graphical representation
 * **srcML file** - a markup format applied to source code that provides syntactic and line/column positional information for all textual tokens
 * **token mapping** - an activity to associate textual, syntactic, and positional information from a srcML file with core and plugin data
 
