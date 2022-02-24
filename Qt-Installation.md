@@ -4,9 +4,9 @@ Qt is a cross-platform IDE designed for creating GUI programs. iTrace-Toolkit wa
 To install Qt, you will need to download the Open Source version of Qt.
 
 The installer can be downloaded from [here](https://www.qt.io/download-qt-installer).
-Launching the installer after it finishes downloading should greet you with the following screen:
+Launching the installer after it finishes downloading should greet you with a screen asking you to sign in with or create an account. 
 
-On the next page, it will ask you to sign in with or create an account. Follow the provided steps to create an account if you do not already have one. Continue through the installation process as normal. When you reach page labeled "Select Components", choose the following packages for a full Qt installation. 
+Follow the provided steps to create an account if you do not already have one. Continue through the installation process as normal. When you reach page labeled "Select Components", choose the following packages for a full Qt installation. 
 
 **NOTE:** iTrace-Toolkit was developed with Qt 5.15.0. Toolkit may work on different versions of Qt, but for best results it is recommended to use 5.15.0.
 
