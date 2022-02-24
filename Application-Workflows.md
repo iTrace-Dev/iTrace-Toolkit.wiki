@@ -36,7 +36,9 @@ Generating fixations can happen before mapping tokens to the plugin data, but it
 
 To generate the fixations, the first step is to select the "Fixation Settings" button. This will greet you with a screen that has a drop-down menu and various setting boxes. The drop-down menu allows switching between which fixation generation algorithm you would like to use. The additional boxes allow you to fine tune the algorithms for various uses.
 Information on each algorithm can be found below:
+
 [Basic Algorithm](https://link.springer.com/article/10.3758/BF03207917)
+
 [IDT and IVT Algorithms](https://link.springer.com/article/10.3758/s13428-016-0738-9)
 
 Fixations can be generated multiple times, and with different settings. Each fixation is mapped to a fixation_run value, allowing multiple batches of fixations to be generated at once.
