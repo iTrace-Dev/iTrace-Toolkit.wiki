@@ -43,6 +43,7 @@ Fixations can be generated multiple times, and with different settings. Each fix
 After fixations have been generated, Toolkit offers the ability to sort through the fixations and select specific subsets of them. To query the fixations, select the "Query Fixations" button. The page that appears contains many different input values, each of which is detailed below:
 
 [[/images/workflows/fixation_query.png|Query Page]]
+
 * Fixation Target
 	* Which files to look for. Use commas to separate multiple files, and leave empty to search all files.
 * Token Type
