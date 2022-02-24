@@ -13,6 +13,7 @@ This is the recommended way to import data into Toolkit. Select "Import Data fro
 Care must be taken if using this method to import Data into Toolkit. Select "Import from XML" and select the individual file you want to import. If an individual file is imported, make sure to also import the corresponding Plugin/Core file.
 [[/images/workflows/xml_import.png|Imported Data]]
 Each session contained within the imported data will be displayed in a checkbox list. For future tasks, each session can be checked/unchecked to include/exclude the session from future calculations.
+
 **NOTE:** It is generally recommended to only import sessions recorded on the same code base.
 
 ## Mapping Tokens
@@ -25,6 +26,7 @@ After this file has been made, select the "Map Tokens" button. This will bring u
 This step of the process usually takes a while to complete. The speed is dependant on the size of the srcML Archive file and how many sessions you are evaluating.
 
 Checking the database now will show that the ide_plugin data should have token and syntactic context information filled out.
+
 **NOTE:** This process can only be performed on sessions that involved source code which srcML is able to work with. See the [https://www.srcml.org/documentation.html](srcML Documentation page) for more information.
 
 ## Generating Fixations
