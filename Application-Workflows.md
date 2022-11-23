@@ -9,8 +9,8 @@ We recommend installing a tool to help look through the data stored in the datab
 Toolkit requires iTrace Core and associated iTrace IDE Plugin data to perform its calculations. Toolkit provides two ways to import this data:
 ### Folder Import
 This is the recommended way to import data into Toolkit. Select "Import Data from Folder" and then select the folder that houses your Core and Plugin data. This option will automatically loop through the folder, find all valid data files, and import them if it finds a matching pair.
-### File Import
-Care must be taken if using this method to import Data into Toolkit. Select "Import from XML" and select the individual file you want to import. If an individual file is imported, make sure to also import the corresponding Plugin/Core file.
+### Database Import
+A previously used iTrace Database can be imported, brigning in a copy of all of the data from the database. This can help consolidate data from multiple tasks, if one larger file is needed.
 
 [[/images/workflows/xml_import.png|Imported Data]]
 
@@ -69,7 +69,9 @@ The remaining buttons are explained below:
 * Load SQL File and Filter
 	* Loads a .sql file and queries the database with the command within. Exports the queried data into the file format specified in the Output File Type box.
 * Close
-	* Exits back to the main Toolkit screen
+	* Exits back to the main Toolkit screen.
+* Output Folder
+	* Allows the user to set which folder any filter output will be sent to.
 * Filter
 	* Filters the fixations within the database using the currently selected settings. Exports the queried data into the file format specified in the Output File type box.
 
@@ -79,6 +81,3 @@ This is not the only way to query data from the database. Because we use SQLite 
 
 ## Log File
 Toolkit generates a log file on launch that prints information about your session. This file is contained within the executable's directory. In the event of a crash, please report the crash alongside the log file.
-
-## Current Issues
-Toolkit will occasionally crash unexpectedly. This crash has not been observed to corrupt any data within the database. If Toolkit crashes in the middle of some calculation, simply relaunch Toolkit, open the same database, and perform the same calculation again. If this crashes again, send a bug report alongside the log file.
