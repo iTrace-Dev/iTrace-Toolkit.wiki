@@ -1,4 +1,4 @@
-[[/images/erd/iTrace-PostProcessing-ERD.png|Image of an ERD]]
+[[/images/erd/iTrace-Toolkit_ERD.svg|Image of an ERD]]
 
 **`gaze` table:** Table used to contain all gazes captured
 * event_time: unique id for each gaze recorded by the tracker (Windows OS file time resolution)
